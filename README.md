@@ -76,3 +76,7 @@ python server.py
 ```bash
 cp dataset.json dataset_backup_$(date +%Y%m%d).json
 ```
+
+## Icon
+
+`icons/icon.svg` is the source (text lines with highlighted spans inside angle brackets). The PNGs are renders of it: `apple-touch-icon.png` (180, iPhone Home Screen), `icon-192.png` and `icon-512.png`. Re-render them when the SVG changes.
